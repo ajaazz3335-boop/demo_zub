@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ЭМАЛЬ — стоматологическая клиника</title>
+<meta name="description" content="ЭМАЛЬ — стоматологическая клиника. Диагностика, лечение, гигиена, имплантация, протезирование и ортодонтия.">
+<meta name="theme-color" content="#010101">
+<style>
+@font-face{font-family:Manrope;src:url(__F400__);font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url(__F500__);font-weight:500;font-display:swap}
+@font-face{font-family:Manrope;src:url(__F800__);font-weight:800;font-display:swap}
+:root{--b:#2d9ffd;--ink:#010101;--paper:#f1f1f1;--mu:#626262;--ln:#d7d7d7;--ai:#0872c8;--px:24px;--e:cubic-bezier(.22,1,.36,1)}
+@media(min-width:701px){:root{--px:32px}}@media(min-width:1101px){:root{--px:48px}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:var(--paper);color:var(--ink);font:400 14px/1.5 Manrope,Arial,sans-serif;font-synthesis:none;overflow-x:clip}
+button,a{-webkit-tap-highlight-color:transparent;color:inherit}button{cursor:pointer;font:inherit;background:none;border:0}button:disabled{cursor:default}
+a{text-decoration:none}::selection{background:var(--b);color:var(--ink)}
+:focus-visible{outline:2px solid var(--ai);outline-offset:6px}
+svg.i{flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.skip{position:absolute;left:8px;top:-60px;z-index:20;background:#fff;padding:10px 14px}.skip:focus{top:8px}
+header{position:absolute;inset:0 0 auto;height:80px;z-index:10;color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:0 var(--px)}
+.lg{font-weight:800;letter-spacing:-2px;font-size:28px;line-height:1}.lg sup{font-size:11px;letter-spacing:0;margin-left:2px;vertical-align:top;position:relative;top:-2px}
+header nav{display:none;gap:24px;font-size:12px}header nav a{opacity:.75;transition:opacity .2s}header nav a:hover{opacity:1}
+.rec{display:flex;align-items:center;gap:6px;font-size:12px;border-bottom:1px solid currentColor;padding-bottom:2px}
+@media(min-width:701px){header{height:100px}.lg{font-size:36px}header nav{display:flex;gap:32px}}
+#top{height:200svh;position:relative}
+.st{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,#010101 0%,#010101 8%,#04021f 24%,#0b0874 43%,#1256c5 65%,#2d9ffd 80%,#a9ddfb 92%,#f1f1f1 100%)}
+.bd{position:absolute;inset:0;width:100%;height:100%;opacity:.65}
+.hh{position:absolute;left:18%;right:18%;top:50%;z-index:3;text-align:center;color:var(--paper);font-weight:800;line-height:.9;letter-spacing:-.085em;font-size:18vw;will-change:transform}
+.it{position:absolute;left:var(--l);top:var(--t);width:var(--w);max-width:var(--mx);transform:translate(-50%,-50%);pointer-events:none;z-index:2}
+.it.f{z-index:4}.it .m{will-change:transform}
+.it img{display:block;width:100%;filter:drop-shadow(8px 20px 14px #00000020);animation:fa 7s ease-in-out infinite}
+.it:nth-of-type(2) img,.it:nth-of-type(4) img{animation:fb 8s ease-in-out infinite}
+@keyframes fa{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+@keyframes fb{0%,100%{transform:translateY(-8px) rotate(2deg)}50%{transform:translateY(8px) rotate(-2deg)}}
+@keyframes sf{0%,100%{transform:translateY(4px) rotate(-.6deg)}50%{transform:translateY(-8px) rotate(.6deg)}}
+@keyframes de{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sl{position:absolute;left:5%;width:90%;top:46%;z-index:4;text-align:center;color:#fff;opacity:0;visibility:hidden}
+.sl h2{font-size:10vw;font-weight:500;line-height:1.12;letter-spacing:-.055em}
+.sl u{text-decoration:none;position:relative;display:inline-block}.sl u:after{content:"";position:absolute;left:0;right:0;bottom:-.04em;height:3px;background:#fff;transform:rotate(-3deg)}
+.sl p{margin-top:32px;font-size:13px;line-height:1.6;color:#e9f4ff}
+.go{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--paper);color:var(--ink);margin-top:20px;transition:transform .3s var(--e)}.go:hover{transform:translateY(3px)}
+.bt{position:absolute;inset:auto 0 0;padding:0 var(--px) 24px;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;color:var(--ink);font-size:10px;line-height:1.5}
+.bt a{display:flex;align-items:center;gap:12px}.cap{display:grid;place-items:center;width:40px;height:48px;border:1px solid currentColor;border-radius:20px}
+.pl{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--b);transform:scaleX(0);transform-origin:left;z-index:6}
+@media(min-width:701px){#top{height:230svh}.st{min-height:640px}.hh{font-size:min(18vw,340px)}.sl{left:15%;width:70%}.sl h2{font-size:clamp(40px,5.5vw,84px)}.sl p{font-size:14px;margin-top:40px}.go{width:56px;height:56px}.bt{font-size:12px}.it{left:var(--dl);top:var(--dt);width:var(--dw)}.bd{opacity:1}}
+.rm #top{height:100svh}.rm .it img,.rm .pl{animation:none}
+.sec{padding:64px var(--px);border-top:1px solid var(--ln)}@media(min-width:701px){.sec{padding:96px var(--px)}}
+.lab{display:flex;justify-content:space-between;font-size:11px;margin-bottom:48px}.lab b{color:var(--b);font-weight:500;margin-right:6px}.lab span:last-child{color:var(--mu)}
+.h2{font-size:42px;line-height:1.08;font-weight:500;letter-spacing:-.05em}.h2 .g{color:var(--mu);display:block}
+@media(min-width:701px){.h2{font-size:clamp(42px,4.5vw,64px)}}
+.pt{font-size:12px;line-height:1.8;color:var(--mu)}
+.arr{display:inline-flex;align-items:center;gap:8px;font-size:13px;border-bottom:1px solid currentColor;padding-bottom:3px;margin-top:32px}
+.dk .arr{color:var(--paper)}
+#services{border-top:1px solid var(--ln)}
+.sh{display:flex;flex-direction:column;gap:24px;margin-bottom:40px}.sh h2{font-size:52px;line-height:1.05;font-weight:500;letter-spacing:-.055em}.sh h2 .g{color:var(--mu)}.sh h2 .g:after{content:".";color:var(--b)}
+@media(min-width:701px){.sh{flex-direction:row;justify-content:space-between;align-items:flex-end}.sh h2{font-size:clamp(48px,6vw,88px)}.sh p{font-size:14px;text-align:right}}
+.tabs{display:flex;overflow-x:auto;gap:4px;margin-bottom:0;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}@media(min-width:701px){.tabs{flex-wrap:wrap}}
+.tab{flex:none;min-height:48px;padding:0 16px;border-radius:4px;display:flex;align-items:center;gap:8px;font-size:13px;white-space:nowrap;color:var(--ink);transition:background .25s,color .25s}
+.tab small{font-size:10px;color:var(--mu)}.tab sup{font-size:9px;color:var(--mu)}.tab[aria-selected=true]{background:var(--ink);color:var(--paper)}.tab[aria-selected=true] sup{color:var(--b)}
+.sv{display:grid;margin:32px calc(-1*var(--px)) 0;border-top:1px solid var(--ln)}
+@media(min-width:701px){.sv{grid-template-columns:46% 54%;min-height:640px}.sv>.dc{border-top:0;border-left:1px solid var(--ln)}}
+@media(min-width:1101px){.sv{grid-template-columns:50% 50%}}
+.wh{position:relative;min-height:320px;overflow:hidden;outline-offset:-6px;--ws:480px;--we:100px;--ll:112px;touch-action:pan-y}
+@media(max-width:700px){.wh{height:420px}}
+@media(min-width:701px){.wh{--ws:620px;--we:120px;--ll:140px}}@media(min-width:901px){.wh{--we:200px;--ll:212px}}@media(min-width:1101px){.wh{--we:280px;--ll:300px}}@media(min-width:1600px){.wh{--we:360px;--ll:380px}}
+.ci{position:absolute;width:var(--ws);height:var(--ws);left:calc(var(--we) - var(--ws));top:50%;margin-top:calc(var(--ws)/-2);border:1px solid #ccc;border-radius:50%}
+.ci:before{content:"";position:absolute;inset:36px;border:1px solid #ddd;border-radius:50%}
+.dial{position:absolute;inset:0;transition:transform .8s var(--e)}
+.tk{position:absolute;left:50%;top:0;width:1px;background:#bbb;transform-origin:0 calc(var(--ws)/2)}
+.dot{position:absolute;left:var(--we);top:45%;width:10px;height:10px;margin:-5px;border-radius:50%;background:var(--b);box-shadow:0 0 0 8px #f1f1f1,0 0 0 9px #cde6fb}
+@media(min-width:701px){.dot{top:50%}}
+.ls{position:absolute;left:var(--ll);top:45%;right:8px;list-style:none}@media(min-width:701px){.ls{top:50%}}
+.ls li{position:absolute;left:0;top:-24px;right:0;height:48px;display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mu);transition:transform .7s var(--e),opacity .7s var(--e);cursor:pointer}
+.ls li[aria-selected=true]{color:var(--ink);font-weight:500;font-size:20px}.ls li svg{color:var(--b);display:none}.ls li[aria-selected=true] svg{display:block}
+@media(min-width:701px){.ls li[aria-selected=true]{font-size:22px}}@media(min-width:1101px){.ls li[aria-selected=true]{font-size:28px}}
+.wc{position:absolute;left:var(--px);bottom:20px;display:flex;align-items:center;gap:12px;font-size:11px;color:var(--mu);z-index:2}
+.wc button{display:grid;place-items:center;width:40px;height:40px;border:1px solid #bbb;border-radius:50%;color:var(--ink);transition:background .2s}.wc button:hover:not(:disabled){background:#fff}.wc button:disabled{opacity:.35}
+.wc em{font-style:normal;margin-left:6px}
+.dc{padding:24px var(--px);border-top:1px solid var(--ln);display:flex;flex-direction:column;min-height:560px}
+@media(min-width:1101px){.dc{padding:48px 64px 48px 48px}}
+.dc>div{animation:de .45s var(--e)}
+.pic{position:relative;height:240px;background:var(--paper);isolation:isolate;display:grid;place-items:center;border:1px solid var(--ln)}
+@media(min-width:701px){.pic{height:280px}}
+.pic img{max-width:min(360px,80%);max-height:80%;object-fit:contain;mix-blend-mode:multiply;animation:sf 8s ease-in-out infinite}
+.pic:before,.pic:after{content:"";position:absolute;width:14px;height:14px;border:1px solid var(--ink)}.pic:before{left:10px;top:10px;border-right:0;border-bottom:0}.pic:after{right:10px;bottom:10px;border-left:0;border-top:0}
+.pic small{position:absolute;right:30px;bottom:12px;font-size:10px;color:var(--mu)}
+.dm{display:flex;justify-content:space-between;margin:24px 0 8px;font-size:11px;color:var(--mu)}
+.dc h3{font-size:28px;line-height:1.15;font-weight:500;letter-spacing:-.04em}.dc p{font-size:13px;line-height:1.8;color:#333;margin:12px 0 20px;max-width:520px}
+.pr{border-top:1px solid var(--ln);padding-top:20px;font-size:30px;font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.pr small{display:block;font-size:11px;color:var(--mu);letter-spacing:0;font-weight:400;margin-top:2px}
+.sn{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid var(--ln);padding:20px var(--px) 0;margin:0 calc(-1*var(--px));font-size:11px;color:var(--mu)}.sn b{color:var(--ink);font-weight:500;font-size:13px}
+.dk{background:var(--ink);color:var(--paper);border-top:0}.dk .lab span:last-child{color:#999}
+.ab{display:grid;gap:48px;max-width:1440px;margin:0 auto}@media(min-width:701px){.ab{grid-template-columns:1.1fr 1fr;gap:64px}}@media(min-width:1101px){.ab{gap:112px}}
+.ab h2{font-size:52px;line-height:1.05;font-weight:500;letter-spacing:-.055em;margin-bottom:32px}.ab h2 span{color:var(--b);display:block}@media(min-width:701px){.ab h2{font-size:clamp(52px,6vw,88px)}}
+.ab .lead{font-size:16px;opacity:.65;line-height:1.6}.ab .big{font-size:18px;line-height:1.7}@media(min-width:701px){.ab .lead{font-size:18px}.ab .big{font-size:22px}}
+.ab .sm{font-size:14px;line-height:1.9;color:#ffffff99;margin:20px 0 32px}
+.rw{display:grid;grid-template-columns:32px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid #333}.rw:last-child{border-bottom:1px solid #333}.rw small{color:var(--b);font-size:10px;grid-row:span 2;padding-top:4px}.rw b{font-weight:500;font-size:16px}.rw span{font-size:12px;color:#ffffff99;line-height:1.7}
+.hd{display:grid;gap:32px;margin-bottom:56px}@media(min-width:701px){.hd{grid-template-columns:1fr 1fr;align-items:end}.hd .pt{text-align:right}}
+.dcs{display:grid;gap:40px;max-width:1200px;margin:0 auto}@media(min-width:701px){.dcs{grid-template-columns:repeat(3,1fr)}}
+.dcs figure{text-align:left}.pg{aspect-ratio:3/4;max-width:320px;max-height:400px;background:#fff;border:1px solid var(--ln);padding:32px;position:relative;box-shadow:0 8px 24px #00000006;display:flex;flex-direction:column;margin-bottom:20px}
+.pg:before{content:"";position:absolute;inset:8px;border:1px solid var(--ln);pointer-events:none}
+@media(min-width:701px){.dcs figure:nth-child(1) .pg{transform:rotate(-2deg)}.dcs figure:nth-child(2) .pg{transform:rotate(1deg)}.dcs figure:nth-child(3) .pg{transform:rotate(-1deg)}}
+.pg small{font-size:10px;color:var(--mu)}.pg svg{margin:auto auto 8px;color:#c8c8c8}.pg h4{font-size:20px;font-weight:500;line-height:1.2;letter-spacing:-.03em;margin-bottom:16px}.pg i{height:1px;background:var(--ln);margin-bottom:8px}.pg em{font-style:normal;font-size:10px;color:var(--mu);margin-top:8px}
+figcaption b{display:block;font-weight:500;font-size:15px}figcaption span{font-size:12px;color:var(--mu)}
+.dg{display:grid;gap:48px 24px}@media(min-width:560px){.dg{grid-template-columns:1fr 1fr}}@media(min-width:1101px){.dg{grid-template-columns:repeat(4,1fr);gap:48px 32px}}
+.por{position:relative;aspect-ratio:4/5;background:#e5e7e9;overflow:hidden;margin-bottom:20px}.por svg{width:100%;height:100%;display:block}
+.por small{position:absolute;font-size:10px;color:var(--mu)}.por .a{left:12px;top:12px}.por .c{right:12px;bottom:12px}.por .n{right:14px;top:6px;font-size:84px;font-weight:800;letter-spacing:-.06em;color:#fff;opacity:.55;line-height:1}
+.dg h3{font-size:26px;line-height:1.15;letter-spacing:-.04em;font-weight:500}.dg .s{font-size:13px;margin-top:8px}.dg .x{font-size:11px;color:var(--mu);margin-top:2px}.dg .nt{font-size:12px;color:var(--mu);line-height:1.7;margin-top:10px}
+.dg button{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:20px;padding-top:14px;border-top:1px solid var(--ln);font-size:12px;transition:padding .3s var(--e)}.dg button:hover{padding-right:6px}
+.cn{font-size:11px;color:var(--mu);margin-top:40px}
+.lc{display:grid;gap:48px}@media(min-width:701px){.lc{grid-template-columns:.85fr 1.15fr;gap:96px}}
+.lc address{font-style:normal;font-size:20px;line-height:1.4;margin:32px 0}.sc{border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:8px 0}.sc div{display:flex;justify-content:space-between;padding:10px 0;font-size:13px}.sc span{color:var(--mu)}
+.mp{position:relative;min-height:360px;background:#e4e6e7;overflow:hidden}.mp svg.mm{position:absolute;inset:0;width:100%;height:100%}@media(min-width:701px){.mp{min-height:480px}}
+.pin{position:absolute;left:55%;top:42%;width:64px;height:64px;margin:-32px;border-radius:50%;background:var(--b);display:grid;place-items:center;font-weight:800;font-size:26px;box-shadow:0 0 0 10px #2d9ffd33}
+.pin+div{position:absolute;left:55%;top:42%;transform:translate(-50%,52px);background:#f5f5f5;padding:6px 12px;font-size:11px;white-space:nowrap}
+.mp>small{position:absolute;left:14px;bottom:12px;font-size:10px;color:var(--mu)}
+.ap{display:grid;padding:0}@media(min-width:701px){.ap{grid-template-columns:.9fr 1.1fr}}
+.ap>div{padding:64px var(--px)}.ap .l{background:#fff;display:flex;flex-direction:column;gap:24px}.ap .r{background:#d7e8f5}
+.ap h2{font-size:clamp(36px,11.5vw,46px);line-height:1.08;font-weight:500;letter-spacing:-.05em}.ap h2 .g{color:var(--mu);display:block}@media(min-width:701px){.ap h2{font-size:clamp(36px,4.7vw,72px)}.ap>div{padding:96px var(--px)}}
+.ap .l p{font-size:14px;line-height:1.8;max-width:420px}.ap .ln{width:40px;height:1px;background:var(--ink)}.ap .l .pt{margin-top:auto}
+.fm{max-width:600px}.fm h3{font-size:28px;font-weight:500;letter-spacing:-.04em}.fm>p{font-size:12px;color:#455;margin:4px 0 28px}
+fieldset{border:0;display:grid;gap:20px}@media(min-width:560px) and (max-width:700px),(min-width:1101px){fieldset{grid-template-columns:1fr 1fr}}.fw{grid-column:1/-1}
+label.f{display:block;font-size:12px}label.f span{display:flex;justify-content:space-between;margin-bottom:6px}label.f span i{font-style:normal;color:#556}
+input:not([type=checkbox]),select{width:100%;min-height:56px;padding:0 16px;background:#ffffffe6;border:1px solid #bfd1e0;border-radius:8px;font:inherit;font-size:15px;color:var(--ink)}
+input:focus,select:focus{outline:0;border-color:#537fa6;box-shadow:0 0 0 2px #537fa626}input[aria-invalid=true],.cb.bad{border-color:#813b30}
+.er{color:#813b30;font-size:12px;margin-top:6px;min-height:0}
+.cb{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.6}.cb input{margin-top:3px;width:18px;height:18px;accent-color:#244b6b}
+.sb{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:8px;background:#244b6b;color:#fff;font-size:15px;transition:background .2s}.sb:hover:not(:disabled){background:#193c59}
+.ok{text-align:left;max-width:600px}.ok .c{width:64px;height:64px;border-radius:50%;background:#244b6b;color:#fff;display:grid;place-items:center;margin-bottom:24px}.ok h3{font-size:28px;font-weight:500;letter-spacing:-.04em}.ok p{font-size:13px;line-height:1.8;margin:12px 0 24px}.ok b{font-size:22px;letter-spacing:.04em}
+.fq{display:grid;gap:40px}@media(min-width:701px){.fq{grid-template-columns:.75fr 1.25fr;gap:64px}}
+.fq .h2 span{display:block}.fq .t{margin-top:24px;font-size:16px;line-height:1.5;color:var(--mu)}
+.fl{border-bottom:1px solid var(--ln)}.fl h3{font-size:inherit;font-weight:inherit}.fl>div{border-top:1px solid var(--ln)}
+.q{display:flex;align-items:center;gap:20px;width:100%;min-height:80px;padding:24px 0;text-align:left;font-size:17px;letter-spacing:-.02em}.q small{font-size:10px;color:var(--mu)}.q span{flex:1}
+.an{font-size:12px;line-height:1.9;color:#444;padding:0 38px 28px 36px;max-width:640px}@media(min-width:701px){.an{font-size:13px}}
+footer{background:var(--ink);color:var(--paper);padding:32px var(--px)}footer .tp{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between}footer nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:12px;opacity:.75}footer nav a:hover{opacity:1}
+footer .bm{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:32px;padding-top:20px;border-top:1px solid #333;font-size:11px;color:#999;line-height:1.7}.bm p{max-width:460px}.bm b{color:var(--paper);font-weight:500}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<a class="skip" href="#services">Перейти к услугам</a>
+<header><a class="lg" href="#top" aria-label="Эмаль — на главную">эмаль<sup>+</sup></a>
+<nav aria-label="Основная"><a href="#services">Услуги</a><a href="#about">О нас</a><a href="#doctors">Врачи</a><a href="#location">Контакты</a></nav>
+<a class="rec" href="#appointment">Записаться <span data-i="mur,18"></span></a></header>
+<main>
+<section id="top"><div class="st">
+<svg class="bd" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="g2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9ddfb" stop-opacity="0"/><stop offset=".5" stop-color="#a9ddfb" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="mk" x1="0" y1="0" x2="0" y2="1"><stop offset=".05" stop-color="#000"/><stop offset=".24" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset=".98" stop-color="#000"/></linearGradient><mask id="mm"><rect width="1440" height="900" fill="url(#mk)"/></mask></defs>
+<g mask="url(#mm)"><path d="M-120 620C260 300 640 260 1020 360S1380 620 1560 470V640C1300 780 980 560 640 520S120 760-120 800Z" fill="url(#g1)"/><path d="M-80 380C240 150 700 120 1040 250S1400 420 1540 280V420C1300 560 1000 400 680 360S160 520-80 560Z" fill="url(#g2)"/><path d="M-100 760C300 560 700 640 1000 700S1400 760 1540 640" stroke="#fff" stroke-opacity=".25" fill="none"/><path d="M-100 250C300 60 720 40 1040 140S1380 260 1540 150" stroke="#fff" stroke-opacity=".2" fill="none"/><path d="M200 900C420 640 760 560 1100 600S1360 800 1440 760" stroke="#fff" stroke-opacity=".18" fill="none"/></g></svg>
+<h1 class="hh">ЭМАЛЬ</h1><div id="its"></div>
+<div class="sl"><h2>Здоровье начинается<br>с <u>улыбки</u></h2><p>Забота о зубах.<br>Внимание к человеку.</p><a class="go" href="#services" aria-label="К услугам" data-i="adr,20"></a></div>
+<div class="bt"><a href="#services"><span class="cap" data-i="ad,18"></span><span id="hint">Листайте. Улыбайтесь.</span></a><div style="text-align:right">Ваши зубы —<br>в центре внимания</div></div><div class="pl"></div>
+</div></section>
+<section id="services" class="sec"><div class="lab"><span><b>+</b>Забота в деталях</span><span>02 / Услуги</span></div>
+<div class="sh"><h2>Всё для вашей<span class="g"> улыбки</span></h2><p class="pt">От первого знакомства<br>до новой привычки улыбаться.<br>Выберите то, что нужно вам.</p></div>
+<div class="tabs" role="tablist" aria-label="Категории услуг" id="tabs"></div>
+<div class="sv"><div class="wh" id="wh" tabindex="0" role="region" aria-label="Выбор услуги"><div class="ci"><div class="dial" id="dial" aria-hidden="true"></div></div><div class="dot"></div><ul class="ls" id="ls" role="listbox" aria-label="Услуги"></ul>
+<div class="wc"><button id="up" aria-label="Предыдущая услуга" data-i="cu,18"></button><button id="dn" aria-label="Следующая услуга" data-i="cd,18"></button><span id="cnt"></span><em id="hn"></em></div></div>
+<div class="dc" role="tabpanel" id="dc" aria-live="polite" aria-atomic="true"></div></div>
+<div class="sn"><b>Красота улыбки начинается со здоровья</b><span>Цены демонстрационные. Окончательная стоимость определяется после осмотра.</span></div></section>
+<section id="about" class="sec dk"><div class="lab"><span><b>+</b>О нас</span><span>03 / Эмаль</span></div><div class="ab"><div><h2>Здесь вас<span>услышат.</span></h2><p class="lead">Стоматология начинается<br>с доверия, а не с кресла.</p><a class="arr" href="#doctors">Познакомиться с командой <span data-i="adr,16"></span></a></div>
+<div><p class="big">«ЭМАЛЬ» — место, где можно спокойно задать вопросы, разобраться в лечении и выбрать свой следующий шаг.</p><p class="sm">Для нас важно относиться к человеку так же внимательно, как к каждому зубу. Без сложных слов там, где можно объяснить просто. С понятным планом, уважением к вашему времени и заботой о том, как вы себя чувствуете.</p>
+<div class="rw"><small>01</small><b>Сначала слушаем</b><span>Ваши ощущения и пожелания — отправная точка для разговора о лечении.</span></div><div class="rw"><small>02</small><b>Объясняем по делу</b><span>Обсуждаем варианты, последовательность и стоимость до начала работы.</span></div><div class="rw"><small>03</small><b>Думаем о будущем</b><span>Уделяем внимание сохранению зубов и привычкам, которые помогают им оставаться здоровыми.</span></div></div></div></section>
+<section id="certificates" class="sec"><div class="lab"><span><b>+</b>Грамоты и документы</span><span>04 / Эмаль</span></div><div class="hd"><h2 class="h2">За заботой —<span class="g">знания</span></h2><p class="pt">Здесь появятся документы об образовании специалистов и грамоты клиники.</p></div><div class="dcs" id="dcs"></div></section>
+<section id="doctors" class="sec"><div class="lab"><span><b>+</b>Наши врачи</span><span>05 / Эмаль</span></div><div class="hd"><h2 class="h2">Внимательные люди.<span class="g">Точная работа.</span></h2><p class="pt">Знакомство с врачом — первый шаг<br>к спокойному лечению.</p></div><div class="dg" id="dg"></div><p class="cn">Вместо фотографий используются изображения-заглушки.</p></section>
+<section id="location" class="sec"><div class="lab"><span><b>+</b>Где нас найти</span><span>06 / Эмаль</span></div><div class="lc"><div><h2 class="h2">Улыбка<span class="g">ближе.</span></h2><address>Москва,<br>ул. Усачёва, 18, стр. 2</address><div class="sc"><div><span>Понедельник — суббота</span><b>09:00 — 21:00</b></div><div><span>Воскресенье</span><b>10:00 — 18:00</b></div></div><a class="arr" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D1%83%D0%BB.%20%D0%A3%D1%81%D0%B0%D1%87%D1%91%D0%B2%D0%B0%2C%2018%2C%20%D1%81%D1%82%D1%80.%202">Открыть в Яндекс Картах <span data-i="adr,16"></span></a><p class="pt" style="margin-top:20px">Адрес и расписание вымышлены для демонстрации. Схема не предназначена для навигации.</p></div>
+<div class="mp"><svg class="mm" viewBox="0 0 700 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="40" y="300" width="250" height="170" fill="#d3dcd1"/><g fill="#d6d9db"><rect x="320" y="40" width="150" height="100"/><rect x="500" y="40" width="170" height="130"/><rect x="40" y="40" width="230" height="110"/><rect x="330" y="300" width="160" height="150"/><rect x="520" y="300" width="150" height="170"/></g><g stroke="#fff" stroke-width="22" fill="none"><path d="M0 200H700"/><path d="M300 0V520"/><path d="M0 500L700 120" stroke-width="14"/></g><g stroke="#fff" stroke-width="10"><path d="M500 0V520"/><path d="M0 270H700"/></g><path d="M120 440C200 380 260 300 385 218" stroke="#0872c8" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" fill="none"/><g font-size="11" fill="#7a8084" font-family="Manrope,Arial"><text x="320" y="196">ул. Трубецкая</text><text x="318" y="500" transform="rotate(-90 318 500)">ул. Усачёва</text><text x="130" y="392" font-size="13">Сквер</text><text x="540" y="496" font-size="13">Москва / схема района</text></g></svg><div class="pin">э</div><div>Вы рядом с улыбкой</div><small>Схема-заглушка</small></div></div></section>
+<section id="appointment" class="sec ap" style="padding:0"><div class="l"><div class="lab" style="margin:0"><span><b>+</b>Запись на приём</span><span>07 / Эмаль</span></div><h2>Первый шаг —<span class="g">познакомиться.</span></h2><p>Оставьте имя и телефон. Мы обсудим, что вас беспокоит, поможем сориентироваться и подберём удобное время для визита.</p><span class="ln"></span><p style="font-size:13px">Спокойно. Понятно. С вниманием к вам.</p><p class="pt">Демонстрационная запись: заявка сохраняется на сайте, реальный приём не бронируется.</p></div>
+<div class="r"><div class="fm" id="fm"><h3>Давайте начнём</h3><p>Достаточно пары слов о себе</p>
+<form id="f" novalidate><fieldset><label class="f"><span>Ваше имя</span><input name="n" autocomplete="given-name" placeholder="Как к вам обращаться" maxlength="80" required aria-describedby="e-n"><div class="er" id="e-n" role="alert"></div></label>
+<label class="f"><span>Телефон</span><input name="p" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67" maxlength="25" required aria-describedby="e-p"><div class="er" id="e-p" role="alert"></div></label>
+<label class="f"><span>Что вас интересует <i>Необязательно</i></span><select name="d" id="sd"><option value="">Нужна консультация</option></select></label>
+<label class="f"><span>Удобная дата <i>Необязательно</i></span><input name="t" type="date" id="dt" aria-describedby="e-t"><div class="er" id="e-t" role="alert"></div></label>
+<div class="fw"><label class="cb"><input type="checkbox" name="c" aria-describedby="e-c">Согласен на обработку имени и телефона для связи по заявке</label><div class="er" id="e-c" role="alert"></div></div>
+<button class="sb fw" type="submit" id="sbtn">Оставить заявку <span data-i="aur,18"></span></button></fieldset></form></div></div></section>
+<section id="faq" class="sec"><div class="lab"><span><b>+</b>Частые вопросы</span><span>08 / Эмаль</span></div><div class="fq"><div><h2 class="h2">Можно<span class="g">спросить.</span></h2><p class="t">Отвечаем на то, что важно знать<br>до первого визита.</p><a class="arr" href="#appointment">Обсудить свой вопрос <span data-i="adr,16"></span></a></div><div class="fl" id="fl"></div></div></section>
+</main>
+<footer><div class="tp"><a class="lg" href="#top" aria-label="Эмаль — на главную">эмаль<sup>+</sup></a><nav aria-label="Футер"><a href="#services">Услуги</a><a href="#about">О нас</a><a href="#certificates">Грамоты</a><a href="#doctors">Врачи</a><a href="#location">Контакты</a><a href="#appointment">Запись</a><a href="#faq">Вопросы</a></nav><a class="rec" href="#top">Наверх <span data-i="au,16"></span></a></div>
+<div class="bm"><span><b>Эмаль</b> / Здоровье начинается с улыбки</span><p>Демонстрационный сайт. Сведения о врачах, адресе и стоимости вымышлены. Изображения документов и портретов — заглушки.</p></div></footer>
+<script>
+const D=__DATA__,IMG=__IMG__,$=s=>document.querySelector(s),clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const P={mur:'M13 5h6v6M19 5 5 19',adr:'m7 7 10 10M17 7v10H7',ad:'M12 5v14m7-7-7 7-7-7',au:'m5 12 7-7 7 7M12 19V5',aur:'M7 7h10v10M7 17 17 7',cu:'m18 15-6-6-6 6',cd:'m6 9 6 6 6-6',pl:'M5 12h14M12 5v14',mi:'M5 12h14',ck:'M20 6 9 17l-5-5',fb:'M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4M14 2v4a2 2 0 0 0 2 2h4M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM7 16.5 8 22l-3-1-3 1 1-5.5'};
+const ic=(n,s=18,x='')=>`<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true" ${x}><path d="${P[n]}"/></svg>`;
+document.querySelectorAll('[data-i]').forEach(e=>{const[a,b]=e.dataset.i.split(',');e.insertAdjacentHTML('afterbegin',ic(a,+b))});
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;if(RM)document.documentElement.classList.add('rm');
+/* HERO */
+const INS=[['spatula','7%','38%','54vw','10%','42%','34vw','500px',28,.85,0],['tweezers','94%','36%','56vw','90%','36%','32vw','480px',28,.9,0],['braces','27%','72%','43vw','27%','76%','24vw','360px',-18,1,1],['clamp','32%','28%','23vw','34%','29%','14vw','200px',-24,.9,0],['impression-tray','79%','66%','46vw','76%','68%','25vw','360px',22,1,0]];
+const VV=[[-1,-.35],[1,-.25],[-.8,.9],[-.6,-.8],[.9,.85]];
+$('#its').innerHTML=INS.map(a=>`<div class="it${a[10]?' f':''}" style="--l:${a[1]};--t:${a[2]};--w:${a[3]};--dl:${a[4]};--dt:${a[5]};--dw:${a[6]};--mx:${a[7]}"><div class="m"><img src="${IMG['/images/instruments/'+a[0]+'.png']}" alt="" aria-hidden="true" fetchpriority="high"></div></div>`).join('');
+const hs=$('#top'),hh=document.querySelector('.hh'),sl=$('.sl'),pl=$('.pl'),hint=$('#hint'),ms=[...document.querySelectorAll('.m')];let tick=0;
+function hero(){tick=0;const r=hs.getBoundingClientRect(),p=RM?0:clamp(-r.top/Math.max(1,r.height-innerHeight)),k=clamp((p-.4)/.35);
+hh.style.transform=RM?'translateY(calc(-50% - 25svh)) scale(.66)':`translateY(calc(-50% - ${p*30}svh)) scale(${1-p*.34})`;
+ms.forEach((m,i)=>{const a=INS[i];m.style.transform=`translate3d(${VV[i][0]*p*130}vw,${VV[i][1]*p*75}vh,0) scale(${1+p*3.5}) rotate(${a[8]+p*12}deg)`;m.parentNode.style.opacity=a[9]*(1-clamp((p-.45)/.35))});
+const kk=RM?1:k;sl.style.opacity=kk;sl.style.transform=`translateY(${(1-kk)*40}px)`;sl.style.visibility=kk?'visible':'hidden';pl.style.transform=`scaleX(${p})`;hint.textContent=p>=.5?'Найдём вашу улыбку':'Листайте. Улыбайтесь.'}
+const rq=()=>{if(!tick)tick=requestAnimationFrame(hero)};addEventListener('scroll',rq,{passive:true});addEventListener('resize',rq);hero();
+/* SERVICES */
+const C=D.catalog.categories,fmt=new Intl.NumberFormat('ru-RU'),pad=n=>String(n).padStart(2,'0');let ci=0,si=0;
+$('#tabs').innerHTML=C.map((c,i)=>`<button class="tab" role="tab" id="tb${i}" data-i="${i}" aria-controls="dc"><small>${pad(i+1)}</small>${c.name}<sup>${c.services.length}</sup></button>`).join('');
+$('#dial').innerHTML=Array.from({length:72},(_,i)=>`<i class="tk" style="height:${i%3?12:20}px;transform:rotate(${i*5}deg)"></i>`).join('');
+function render(first){const c=C[ci],n=c.services.length,s=c.services[si];
+document.querySelectorAll('.tab').forEach((t,i)=>{t.setAttribute('aria-selected',i==ci);t.tabIndex=i==ci?0:-1});
+const ls=$('#ls');if(ls.dataset.c!=ci){ls.dataset.c=ci;ls.innerHTML=c.services.map((v,i)=>`<li role="option" id="o${i}" data-i="${i}">${v.shortName}${ic('aur',20)}</li>`).join('')}
+[...ls.children].forEach((li,i)=>{const o=i-si;li.setAttribute('aria-selected',o==0);li.style.transform=`translate3d(${-Math.abs(o)*28}px,${o*92}px,0) rotate(${o*4}deg)`;li.style.opacity=Math.abs(o)>2?0:Math.abs(o)==2?.38:1;li.style.visibility=Math.abs(o)>2?'hidden':'visible'});
+$('#wh').setAttribute('aria-activedescendant','o'+si);$('#dial').style.transform=`rotate(${-si*24}deg)`;
+$('#up').disabled=si==0;$('#dn').disabled=si==n-1;$('#cnt').textContent=pad(si+1)+' / '+pad(n);$('#hn').textContent=n>1?'Прокрутите, чтобы выбрать услугу':'Одна цель — гармоничная улыбка';
+$('#dc').setAttribute('aria-labelledby','tb'+ci);
+const u=s.id=='implant'?'за установку имплантата':s.id=='braces'?'за одну челюсть':'за услугу';
+$('#dc').innerHTML=`<div><div class="pic"><img src="${IMG[s.image]}" alt="${s.name}"><small>Эмаль / ${pad(ci+1)}.${pad(si+1)}</small></div><div class="dm"><span>${c.title}</span><span>${pad(si+1)} — ${pad(n)}</span></div><h3>${s.name}</h3><p>${s.description}</p><div class="pr">от ${fmt.format(s.price)} ₽<small>${u}</small></div></div>`}
+const pick=(c,s)=>{ci=c;si=s;render()},go=i=>{const n=C[ci].services.length;if(i>=0&&i<n&&i!=si){si=i;render()}};
+$('#tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(t)pick(+t.dataset.i,0)});
+$('#tabs').addEventListener('keydown',e=>{const n=C.length;let i=ci;if(e.key=='ArrowRight')i=(ci+1)%n;else if(e.key=='ArrowLeft')i=(ci+n-1)%n;else if(e.key=='Home')i=0;else if(e.key=='End')i=n-1;else return;e.preventDefault();pick(i,0);$('#tb'+i).focus()});
+$('#up').onclick=()=>go(si-1);$('#dn').onclick=()=>go(si+1);
+const wh=$('#wh');let acc=0,lock=0,y0=0,sw=0;
+wh.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY))return;const d=e.deltaY,n=C[ci].services.length;if((d>0&&si>=n-1)||(d<0&&si<=0))return;e.preventDefault();const t=Date.now();if(t<lock)return;acc+=d;if(Math.abs(acc)>36){go(si+(acc>0?1:-1));acc=0;lock=t+320}},{passive:false});
+wh.addEventListener('pointerdown',e=>{y0=e.clientY;sw=0});
+wh.addEventListener('pointerup',e=>{const d=e.clientY-y0;if(Math.abs(d)>32){sw=1;go(si+(d<0?1:-1))}});
+wh.addEventListener('click',e=>{if(sw){sw=0;return}const li=e.target.closest('li');if(li)go(+li.dataset.i)},true);
+wh.addEventListener('keydown',e=>{const n=C[ci].services.length,k=e.key;if(k=='ArrowUp')go(si-1);else if(k=='ArrowDown')go(si+1);else if(k=='Home')go(0);else if(k=='End')go(n-1);else return;e.preventDefault()});
+render();
+/* CERTS */
+$('#dcs').innerHTML=[['Дипломы специалистов','Базовое образование'],['Повышение квалификации','Обучение и профессиональный рост'],['Грамоты и награды','Профессиональное признание']].map((a,i)=>`<figure><div class="pg"><small>Эмаль / ${pad(i+1)}</small>${ic('fb',40,'stroke-width="1"')}<h4>Здесь будет<br>документ</h4><i></i><i style="width:70%"></i><i style="width:45%"></i><em>Изображение-заглушка</em></div><figcaption><b>${a[0]}</b><span>${a[1]}</span></figcaption></figure>`).join('');
+/* DOCTORS */
+const pr=new Intl.PluralRules('ru-RU'),yr={one:'год',few:'года',many:'лет',other:'года'};
+$('#dg').innerHTML=D.doctors.items.map((d,i)=>`<article><div class="por"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><ellipse cx="200" cy="215" rx="64" ry="78" fill="#cbd0d5"/><path d="M50 500c0-120 62-190 150-190s150 70 150 190z" fill="#cbd0d5"/></svg><small class="a">Эмаль / ${pad(i+1)}</small><span class="n" aria-hidden="true">${d.firstName[0]}${d.lastName[0]}</span><small class="c">Фото врача</small></div><h3>${d.firstName}<br>${d.lastName}</h3><div class="s">${d.specialty}</div><div class="x">Стаж ${d.experience} ${yr[pr.select(d.experience)]}</div><p class="nt">${d.note}</p><button data-s>Записаться ${ic('adr',16)}</button></article>`).join('');
+$('#dg').addEventListener('click',e=>{if(e.target.closest('[data-s]'))$('#appointment').scrollIntoView({behavior:RM?'auto':'smooth'})});
+/* FAQ */
+let fo=0;function fq(){$('#fl').innerHTML=D.faq.questions.map((q,i)=>`<div><h3><button class="q" aria-expanded="${fo==i+1}" aria-controls="a${i}" data-i="${i+1}"><small>${pad(i+1)}</small><span>${q.question}</span>${ic(fo==i+1?'mi':'pl')}</button></h3><div class="an" id="a${i}" role="region" ${fo==i+1?'':'hidden'}>${q.answer}</div></div>`).join('')}
+fo=1;fq();$('#fl').addEventListener('click',e=>{const b=e.target.closest('.q');if(!b)return;const n=+b.dataset.i;fo=fo==n?0:n;fq();document.querySelector(`[data-i="${n}"].q`).focus()});
+/* FORM */
+$('#sd').insertAdjacentHTML('beforeend',C.map(c=>`<option value="${c.id}">${c.name}</option>`).join(''));
+const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Moscow'}).format(new Date());$('#dt').min=today;
+const fm=$('#fm'),f=$('#f'),err=(k,m)=>{const e=$('#e-'+k);e.textContent=m||'';const i=k=='c'?f.c:f[k=='n'?'n':k=='p'?'p':'t'];i.setAttribute('aria-invalid',!!m);return m?i:null};
+let rid=null,last='';
+f.addEventListener('submit',e=>{e.preventDefault();const n=f.n.value.trim(),dg=f.p.value.replace(/\D/g,''),t=f.t.value,bad=[];
+const pOk=dg.length==11&&'78'.includes(dg[0]),tOk=!t||(/^\d{4}-\d\d-\d\d$/.test(t)&&!isNaN(new Date(t))&&t>=today);
+[err('n',n.length<2?'Укажите имя — не меньше двух букв':''),err('p',pOk?'':'Введите телефон в формате +7 (999) 123-45-67'),err('t',tOk?'':'Выберите сегодняшнюю или будущую дату'),err('c',f.c.checked?'':'Подтвердите согласие, чтобы оставить заявку')].forEach(x=>x&&bad.push(x));
+if(bad.length)return bad[0].focus();
+const rec={name:n,phone:'+7'+dg.slice(-10),directionId:f.d.value,preferredDate:t},h=JSON.stringify(rec);if(h!=last){rid=crypto.randomUUID();last=h}
+const fs=f.querySelector('fieldset'),b=$('#sbtn');fs.disabled=true;f.setAttribute('aria-busy','true');b.childNodes[0].textContent='Сохраняем заявку…';
+setTimeout(()=>{try{const a=JSON.parse(localStorage.getItem('emal-requests')||'[]');if(!a.some(x=>x.id==rid))a.push({id:rid,...rec,createdAt:new Date().toISOString()});localStorage.setItem('emal-requests',JSON.stringify(a))}catch(_){}
+f.hidden=true;fm.querySelectorAll('h3,p').forEach(x=>x.hidden=true);const ok=document.createElement('div');ok.className='ok';ok.innerHTML=`<div class="c">${ic('ck',28)}</div><h3>Заявка сохранена</h3><p>Номер заявки<br><b>${rid.slice(0,8).toUpperCase()}</b></p><p>Это демонстрационная запись. Реальный приём и звонок администратора не назначены.</p><button class="sb" style="padding:0 24px" id="again">Оставить ещё одну заявку</button>`;fm.append(ok);ok.querySelector('h3').focus;
+$('#again').onclick=()=>{ok.remove();f.reset();rid=null;last='';fs.disabled=false;f.removeAttribute('aria-busy');b.childNodes[0].textContent='Оставить заявку ';f.hidden=false;fm.querySelectorAll('h3,p').forEach(x=>x.hidden=false);f.n.focus()}
+},500)});
+</script></body></html>
